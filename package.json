@@ -1,0 +1,12 @@
+{
+  "name": "puerta-abierta",
+  "private": true,
+  "type": "module",
+  "description": "Página de venta, demos y POS de Puerta Abierta",
+  "scripts": {
+    "test": "node tests/prueba.mjs"
+  },
+  "devDependencies": {
+    "puppeteer": "^24.0.0"
+  }
+}
